@@ -1,13 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "YZT7mRuF6YE=",
+  "dgSpecHash": "ZbC/hhNHY5A=",
   "success": true,
-  "projectFilePath": "C:\\Users\\olivi\\OneDrive\\Documents\\edu\\Databasteknik\\Mastermind\\Mastermind\\Mastermind.csproj",
-  "expectedPackageFiles": [
-    "C:\\Users\\olivi\\.nuget\\packages\\microsoft.netcore.app.ref\\10.0.16\\microsoft.netcore.app.ref.10.0.16.nupkg.sha512",
-    "C:\\Users\\olivi\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\10.0.16\\microsoft.windowsdesktop.app.ref.10.0.16.nupkg.sha512",
-    "C:\\Users\\olivi\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\10.0.16\\microsoft.aspnetcore.app.ref.10.0.16.nupkg.sha512",
-    "C:\\Users\\olivi\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\10.0.16\\microsoft.netcore.app.host.win-x64.10.0.16.nupkg.sha512"
-  ],
+  "projectFilePath": "/Users/ludwigwallin/edu/databas-mastermind/Mastermind/Mastermind.csproj",
+  "expectedPackageFiles": [],
   "logs": []
 }
