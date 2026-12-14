@@ -1,4 +1,13 @@
 .neon
-node_modules/
 .env.local
 .env
+
+bin/
+obj/
+
+# OS / editor files
+.DS_Store
+.idea/
+.vs/
+.vscode/
+*.user
