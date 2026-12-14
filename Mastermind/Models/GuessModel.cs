@@ -8,7 +8,7 @@ public class GuessModel
 	public int RoundId { get; set; }
 	public int GuessNumber { get; set; }
 
-	public int CorrectColor { get; set; }
+	public int? CorrectColor { get; set; }
 
-	public int CorrectPositionColor { get; set; }
+	public int? CorrectPosition { get; set; }
 }

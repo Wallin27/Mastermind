@@ -9,12 +9,12 @@ public class MatchModel
 
 	public MatchStatus Status { get; set; }
 
-	public int MaxGuessLimit { get; set; }
+	public int MaxGuesses { get; set; }
 
 	public DateTime CreatedAt { get; set; }
 
 	// FK
-	public int CreaterId { get; set; }
+	public int CreatorId { get; set; }
 	// FK
 	public int? OpponentId { get; set; }
 

@@ -1,12 +1,12 @@
 namespace Mastermind.Models;
 
-public enum RoundStatus { Codemaker, CodeBreaker }
+public enum RoundStatus { WaitingForCode, WaitingForGuess, WaitingForCorrection, Finished }
 public class RoundModel
 {
 	// PK
 	public int Id { get; set; }
 
-	//FK n:m
+	//FK
 	public int MatchId { get; set; }
 
 	public int RoundNumber { get; set; }

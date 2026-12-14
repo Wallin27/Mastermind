@@ -8,5 +8,5 @@ public class SecretCodeModel
 	public int Position {get;set;}
 
 	// FK
-	public int ColorID {get;set;}
+	public int ColorId {get;set;}
 }
