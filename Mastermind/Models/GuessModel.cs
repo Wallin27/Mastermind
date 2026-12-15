@@ -11,4 +11,9 @@ public class GuessModel
 	public int? CorrectColor { get; set; }
 
 	public int? CorrectPosition { get; set; }
+
+	// Navigation Prop
+	public RoundModel Round {get; set;} = null!;
+
+	public List<GuessColorModel> Colors {get; set; } = [];
 }

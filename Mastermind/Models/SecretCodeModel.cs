@@ -9,4 +9,8 @@ public class SecretCodeModel
 
 	// FK
 	public int ColorId {get;set;}
+
+	// Navigation prop - one row is one position with one color
+	public ColorModel Color {get; set;} = null!;
+	public RoundModel Round {get; set;} = null!;
 }

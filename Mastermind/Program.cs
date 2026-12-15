@@ -1,23 +1,18 @@
-using DotNetEnv;
 using Mastermind.Data;
+using Mastermind.Models;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 
-Env.Load();
 
 var builder = WebApplication.CreateBuilder(args);
 
-// Hämta connection string från .env eller appsettings.json
-// (Ändra "DATABASE_URL" om er variabel i .env heter något annat)
-var connectionString = Environment.GetEnvironmentVariable("DATABASE_URL") 
-    ?? builder.Configuration.GetConnectionString("DefaultConnection");
 
 // Koppla databaskontexten till Neon (PostgreSQL)
 builder.Services.AddDbContext<ApplicationDbContext>(options =>
-    options.UseNpgsql(connectionString));
+    options.UseNpgsql(NeonConnection.Get()));
 
 // Aktivera ASP.NET Core Identity och dess färdiga UI
-builder.Services.AddDefaultIdentity<IdentityUser>(options => 
+builder.Services.AddDefaultIdentity<Player>(options => 
     options.SignIn.RequireConfirmedAccount = false)
     .AddEntityFrameworkStores<ApplicationDbContext>();
 
