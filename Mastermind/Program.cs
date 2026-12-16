@@ -9,7 +9,7 @@ var builder = WebApplication.CreateBuilder(args);
 
 // Koppla databaskontexten till Neon (PostgreSQL)
 builder.Services.AddDbContext<ApplicationDbContext>(options =>
-    options.UseNpgsql(NeonConnection.Get()));
+    options.UseNpgsql(NeonConnection.Get()).UseSnakeCaseNamingConvention());;
 
 // Aktivera ASP.NET Core Identity och dess färdiga UI
 builder.Services.AddDefaultIdentity<Player>(options => 
